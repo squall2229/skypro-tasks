@@ -14,11 +14,12 @@ button.addEventListener('click', () => {
         return
     }
 
-    const newTask = {
-        text: input.value.replaceAll('<', '&lt;').replaceAll('>', '&gt;'),
-    }
-
-    tasks.push(newTask)
+    fetch('https://wedev-api.sky.pro/api/v1/albert/comments', {
+        method: 'POST',
+        body: JSON.stringify({  name: 'Albert', text: input.value.replaceAll('<', '&lt;').replaceAll('>', '&gt;') })
+    })
+        .then(response => response.json())
+        .then(data => console.log(data))
 
     input.value = ''
 

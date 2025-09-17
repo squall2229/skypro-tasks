@@ -13,11 +13,19 @@
         "date-fns": "^4.1.0"
     },
     "devDependencies": {
-        "@eslint/js": "^9.16.0",
-        "eslint": "^9.16.0",
-        "eslint-config-prettier": "^9.1.0",
-        "eslint-plugin-prettier": "^5.2.1",
-        "globals": "^15.13.0",
-        "prettier": "^3.4.2"
-    }
+        "@eslint/js": "^9.35.0",
+        "eslint": "^9.35.0",
+        "eslint-config-prettier": "^9.1.2",
+        "eslint-plugin-prettier": "^5.5.4",
+        "globals": "^15.15.0",
+        "prettier": "^3.6.2"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/albertojosanu/skypro-tasks.git"
+    },
+    "bugs": {
+        "url": "https://github.com/albertojosanu/skypro-tasks/issues"
+    },
+    "homepage": "https://github.com/albertojosanu/skypro-tasks#readme"
 }
